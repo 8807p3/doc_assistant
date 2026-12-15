@@ -1,0 +1,22 @@
+{
+  "version": "2026.12.15-1",
+  "updatedAt": "2026-12-15",
+  "rules": [
+    {
+      "id": "exclude-document-section",
+      "enabled": true,
+      "modes": ["draft", "review", "assign_completed"],
+      "type": "exclude",
+      "units": ["文書組"],
+      "condition": "全院所有公文流程本來就會經過文書組，原則一律免會；僅在涉及特殊檔案管理規定、用印／印信借用等文書組本身職掌業務時才需會辦。"
+    },
+    {
+      "id": "caution-info-office",
+      "enabled": true,
+      "modes": ["draft", "review", "assign_completed"],
+      "type": "caution",
+      "units": ["資訊室"],
+      "condition": "僅在涉及院內資訊系統開發或改版、資料庫介接、帳號權限開通、軟硬體／網路採購或資安稽核時才建議會辦；若是外部網站填報、現有系統一般操作或公告、純電子檔轉發則無需會辦。"
+    }
+  ]
+}
