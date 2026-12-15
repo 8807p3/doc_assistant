@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.15-1",
+  "version": "2026.12.15-2",
   "updatedAt": "2026-12-15",
   "rules": [
     {
@@ -9,6 +9,14 @@
       "type": "exclude",
       "units": ["文書組"],
       "condition": "全院所有公文流程本來就會經過文書組，原則一律免會；僅在涉及特殊檔案管理規定、用印／印信借用等文書組本身職掌業務時才需會辦。"
+    },
+    {
+      "id": "exclude-adult-psychiatry",
+      "enabled": true,
+      "modes": ["draft", "review", "assign_completed"],
+      "type": "exclude",
+      "units": ["成人精神醫學科"],
+      "condition": "原則一律免會；僅在公文明確專屬於成人精神醫學科之特定業務時才需會辦，一般性或部級統整案件無需單獨會辦。"
     },
     {
       "id": "caution-info-office",
